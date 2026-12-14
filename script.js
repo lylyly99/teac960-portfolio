@@ -160,7 +160,7 @@ const sections = {
     "MAP · MY LEARNING JOURNEY",
     "From Cambodia to Nebraska",
     "I earned my B.Ed. in Teaching English as a Foreign Language in Cambodia and taught in Phnom Penh. Now I’m studying innovative learning technologies at the University of Nebraska–Lincoln as a Fulbright student.",
-    "One comment from a teacher connects those two experiences for me. A physical mystery box can be more exciting than the same game on a screen. That makes me ask which parts of a lesson belong in the classroom and which would help children practice at home."
+    "<h3>MY INTERESTS</h3><ul style=\"line-height:1.6;padding-left:1.4em\"><li style=\"margin-bottom:.6em\">Integrating AI in education</li><li style=\"margin-bottom:.6em\">Educational apps for student textbooks that build independent learning for English language learners in Cambodia</li><li style=\"margin-bottom:.6em\">Innovative curriculum design</li><li style=\"margin-bottom:.6em\">Personalized and project-based learning</li></ul>"
   ],
   "reflection": [
     "FINAL REFLECTION · TEAC 960",
@@ -190,6 +190,7 @@ function paragraph(line) {
   if (line === 'Design note') return '<strong>Design note</strong>';
   const [label, url] = line.split('|');
   if (url) return '<p><a href="' + url + '" target="_blank" rel="noopener noreferrer">' + label + ' ↗</a></p>';
+  if (line.startsWith('<h3>')) return line;
   return '<p>' + line + '</p>';
 }
 for (const [key, [kicker, title, ...items]] of Object.entries(sections)) {
