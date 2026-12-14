@@ -10,16 +10,16 @@
   <link rel="stylesheet" href="styles.css">
   <style>
     @media (min-width: 960px) { .room .object.robot { left: 27%; right: auto; top: 32%; bottom: auto; } }
-    #reading-journal{background:#fffaf1;color:#332b41;border:3px solid #392f48;box-shadow:5px 5px #392f48;border-radius:16px;padding:clamp(16px,4vw,36px);margin:30px 0;text-align:left;line-height:1.6}
-    #reading-journal h2{font-size:clamp(23px,3vw,34px);line-height:1.2;margin:8px 0}
-    #reading-journal h3{margin:24px 0 8px}
-    #reading-journal details{border-top:2px solid #ded4d5;padding:6px 0}
-    #reading-journal summary{cursor:pointer;font-weight:bold;padding:10px 0}
-    #reading-journal summary span{display:inline-block;background:#e9dfff;border-radius:5px;padding:2px 8px;margin-right:8px;font:700 14px monospace}
-    #reading-journal p{max-width:72ch;margin:10px 0}
-    #reading-journal .credit{font-size:14px;color:#62536c}
-    #reading-journal button{background:#ffe4ab;border:2px solid #392f48;border-radius:7px;padding:10px 14px;margin:4px 0 12px;color:#332b41;font-weight:bold;cursor:pointer}
-    #reading-journal summary:hover,#reading-journal button:hover{color:#80346a}
+    :is(#reading-journal,#unit-app){background:#fffaf1;color:#332b41;border:3px solid #392f48;box-shadow:5px 5px #392f48;border-radius:16px;padding:clamp(16px,4vw,36px);margin:30px 0;text-align:left;line-height:1.6}
+    :is(#reading-journal,#unit-app) h2{font-size:clamp(23px,3vw,34px);line-height:1.2;margin:8px 0}
+    :is(#reading-journal,#unit-app) h3{margin:24px 0 8px}
+    :is(#reading-journal,#unit-app) details{border-top:2px solid #ded4d5;padding:6px 0}
+    :is(#reading-journal,#unit-app) summary{cursor:pointer;font-weight:bold;padding:10px 0}
+    :is(#reading-journal,#unit-app) summary span{display:inline-block;background:#e9dfff;border-radius:5px;padding:2px 8px;margin-right:8px;font:700 14px monospace}
+    :is(#reading-journal,#unit-app) p{max-width:72ch;margin:10px 0}
+    :is(#reading-journal,#unit-app) .credit{font-size:14px;color:#62536c}
+    :is(#reading-journal,#unit-app) button{background:#ffe4ab;border:2px solid #392f48;border-radius:7px;padding:10px 14px;margin:4px 0 12px;color:#332b41;font-weight:bold;cursor:pointer}
+    :is(#reading-journal,#unit-app) summary:hover,:is(#reading-journal,#unit-app) button:hover{color:#80346a}
   </style>
 </head>
 <body>
@@ -70,8 +70,32 @@
         <button data-panel="skills"><span>03</span><b>Skills I Shared</b><small>My contribution ↗</small></button>
         <button data-panel="reflection"><span>04</span><b>Reflection</b><small>What changed? ↗</small></button>
       </section>
+      <section id="unit-app" aria-labelledby="unit-title">
+        <p class="eyebrow">05 · SOMETHING BIG · DESIGN STORY</p>
+        <h2 id="unit-title">How I designed my English unit app</h2>
+        <h3>Where did the idea come from?</h3>
+        <p>A former colleague at the English language school where I taught in Cambodia asked me to share what I’d been learning at the University of Nebraska–Lincoln. I told her we could turn a whole textbook unit into short, interactive games. She could pick one to warm up her class or use several to review the unit. Later, children could play the same games at home on their own.</p>
+        <p>That conversation gave me a question to design around. How could I make a game that a teacher could start in a few minutes and a child could play without the teacher beside them?</p>
+        <details open>
+          <summary><span>01</span> What was my design process?</summary>
+          <p>I used the <strong>10(D) 8(Re) framework</strong> to trace how my design changed across several unit apps. Each prototype taught me something I could take into the next one.</p>
+          <p><strong>Define and describe.</strong> I started with the learners and the textbook. I read the Student Book, Teacher Guide and Workbook, matched each game to a unit objective and wrote down what the children should be able to do. I saved those steps as my English Review App Prompts skill so I could reuse them with another unit.</p>
+          <p><strong>Design and develop.</strong> For Unit 7, <em>I Am Hungry!</em>, I built ten short food activities with a guide named Bao. I let teachers choose the order. For the nursery app <em>What I Wear!</em>, I worked with Claude to choose the illustrations before it built the whole app. I added replayable audio and Teacher Help on each screen.</p>
+          <p><strong>Dog Food, deliver and discover.</strong> “Dog Food” meant trying the app myself. For <em>My Clothes Adventure</em>, I asked ChatGPT to check Claude’s work before I reviewed it. When I shared the EK1 classroom app with a teacher, she noticed that children could recognize pictures before they could read the choices. She also spotted a game where every answer was No.</p>
+          <p><strong>Re-design and test again.</strong> I revised my visual design instructions after class feedback. My next EK1 revision is to replace written choices with pictures, mix Yes and No answers and check each recording against its picture. For Unit 8, I compared Codex and Claude after hearing a problem with the Codex voice. I still need to test the revised audio on the devices children will use.</p>
+          <button type="button" data-panel="big">Try the unit apps ↗</button>
+          <button type="button" data-panel="skills">Explore my prompt and design skills ↗</button>
+        </details>
+        <details>
+          <summary><span>02</span> What role did research play in my design?</summary>
+          <p><strong>Who decides what comes next?</strong> Lucas (2026, p. 7) helped me explain why I wanted teachers to control the order of the games. A teacher who hears children struggling with food vocabulary can go straight to a listening activity in Unit 7, even if the class has already moved ahead in the book.</p>
+          <p><strong>When should I check the AI’s work?</strong> Kazemitabaar et al. (2024, p. 2) described how dividing AI work into steps can give people more control. That matched my experience choosing visuals with Claude. Building the nursery app took nearly an hour, but the final review took about ten minutes. Previously, I could spend an hour just checking a finished app.</p>
+          <p><strong>What counts as evidence of learning?</strong> Olmanson et al. (2026, pp. 485, 490, 492) helped me see why teachers and learners need to try a prototype in the setting where they will use it. The EK1 teacher’s comment made this concrete for me. A child could score perfectly by tapping No without listening to a single word. My next test is to watch whether children can listen, choose the matching picture and start another round without an adult explaining what to do.</p>
+          <a href="#reading-journal">Read my weekly reflections ↓</a>
+        </details>
+      </section>
       <section id="reading-journal" aria-labelledby="journal-title">
-        <p class="eyebrow">05 · READING JOURNAL</p>
+        <p class="eyebrow">06 · READING JOURNAL</p>
         <h2 id="journal-title">How the readings shaped my projects</h2>
         <p>My notes from Weeks 12–15 trace the decisions behind my quizzes and English learning apps. Open a question to read what I tried and what I want to test next.</p>
         <details open>
