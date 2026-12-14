@@ -21,6 +21,8 @@
     :is(#reading-journal,#unit-app,#all-work) button{background:#ffe4ab;border:2px solid #392f48;border-radius:7px;padding:10px 14px;margin:4px 0 12px;color:#332b41;font-weight:bold;cursor:pointer}
     :is(#reading-journal,#unit-app,#all-work) summary:hover,:is(#reading-journal,#unit-app,#all-work) button:hover{color:#80346a}
     #all-work a{display:inline-block;background:#ffe4ab;border:2px solid #392f48;border-radius:7px;padding:10px 14px;color:#332b41;font-weight:bold} #all-work a:hover,#all-work a:focus-visible{background:#e9dfff}
+    #project-notes{background:#ffe4ab;border:2px solid #392f48;border-radius:7px;padding:10px 14px;margin:6px 0 0;color:#332b41;font-weight:bold;cursor:pointer;box-shadow:3px 3px #392f48}
+    #project-notes:hover,#project-notes:focus-visible{background:#e9dfff}
   </style>
 </head>
 <body>
@@ -37,6 +39,7 @@
           <h1>Welcome to<br><em>my learning lab.</em></h1>
           <p class="intro-copy">I'm Hengly Te. This little room is a map of my learning journey—from trying new AI tools to building projects, sharing skills, and thinking more critically about what AI can do.</p>
           <p class="hint"><span class="hint-dot"></span> Choose an object in the room to explore.</p>
+          <button id="project-notes" type="button" data-panel="timeline" aria-haspopup="dialog">Start here · Project design notes in order ↗</button>
         </div>
         <div class="profile-stamp"><span class="stamp-flag">🇰🇭</span><span>CAMBODIA<br><b>↔</b> NEBRASKA</span><span class="stamp-corn">🌽</span></div>
       </section>
@@ -74,6 +77,7 @@
       <section id="unit-app" aria-labelledby="unit-title">
         <p class="eyebrow">05 · SOMETHING BIG · DESIGN STORY</p>
         <h2 id="unit-title">How I designed my English unit app</h2>
+        <button type="button" data-panel="timeline">Read all project design notes in order ↗</button>
         <h3>Where did the idea come from?</h3>
         <p>A former colleague at the English language school where I taught in Cambodia asked me to share what I’d been learning at the University of Nebraska–Lincoln. I told her we could turn a whole textbook unit into short, interactive games. She could pick one to warm up her class or use several to review the unit. Later, children could play the same games at home on their own.</p>
         <p>That conversation gave me a question to design around. How could I make a game that a teacher could start in a few minutes and a child could play without the teacher beside them?</p>
@@ -173,6 +177,6 @@
       <div id="modal-content"></div>
     </section>
   </div>
-  <script src="script.js?v=fall26-interests"></script>
+  <script src="script.js?v=design-notes-14"></script>
 </body>
 </html>
