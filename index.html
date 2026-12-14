@@ -10,16 +10,17 @@
   <link rel="stylesheet" href="styles.css">
   <style>
     @media (min-width: 960px) { .room .object.robot { left: 27%; right: auto; top: 32%; bottom: auto; } }
-    :is(#reading-journal,#unit-app){background:#fffaf1;color:#332b41;border:3px solid #392f48;box-shadow:5px 5px #392f48;border-radius:16px;padding:clamp(16px,4vw,36px);margin:30px 0;text-align:left;line-height:1.6}
-    :is(#reading-journal,#unit-app) h2{font-size:clamp(23px,3vw,34px);line-height:1.2;margin:8px 0}
-    :is(#reading-journal,#unit-app) h3{margin:24px 0 8px}
-    :is(#reading-journal,#unit-app) details{border-top:2px solid #ded4d5;padding:6px 0}
-    :is(#reading-journal,#unit-app) summary{cursor:pointer;font-weight:bold;padding:10px 0}
-    :is(#reading-journal,#unit-app) summary span{display:inline-block;background:#e9dfff;border-radius:5px;padding:2px 8px;margin-right:8px;font:700 14px monospace}
-    :is(#reading-journal,#unit-app) p{max-width:72ch;margin:10px 0}
-    :is(#reading-journal,#unit-app) .credit{font-size:14px;color:#62536c}
-    :is(#reading-journal,#unit-app) button{background:#ffe4ab;border:2px solid #392f48;border-radius:7px;padding:10px 14px;margin:4px 0 12px;color:#332b41;font-weight:bold;cursor:pointer}
-    :is(#reading-journal,#unit-app) summary:hover,:is(#reading-journal,#unit-app) button:hover{color:#80346a}
+    :is(#reading-journal,#unit-app,#all-work){background:#fffaf1;color:#332b41;border:3px solid #392f48;box-shadow:5px 5px #392f48;border-radius:16px;padding:clamp(16px,4vw,36px);margin:30px 0;text-align:left;line-height:1.6}
+    :is(#reading-journal,#unit-app,#all-work) h2{font-size:clamp(23px,3vw,34px);line-height:1.2;margin:8px 0}
+    :is(#reading-journal,#unit-app,#all-work) h3{margin:24px 0 8px}
+    :is(#reading-journal,#unit-app,#all-work) details{border-top:2px solid #ded4d5;padding:6px 0}
+    :is(#reading-journal,#unit-app,#all-work) summary{cursor:pointer;font-weight:bold;padding:10px 0}
+    :is(#reading-journal,#unit-app,#all-work) summary span{display:inline-block;background:#e9dfff;border-radius:5px;padding:2px 8px;margin-right:8px;font:700 14px monospace}
+    :is(#reading-journal,#unit-app,#all-work) p{max-width:72ch;margin:10px 0}
+    :is(#reading-journal,#unit-app,#all-work) .credit{font-size:14px;color:#62536c}
+    :is(#reading-journal,#unit-app,#all-work) button{background:#ffe4ab;border:2px solid #392f48;border-radius:7px;padding:10px 14px;margin:4px 0 12px;color:#332b41;font-weight:bold;cursor:pointer}
+    :is(#reading-journal,#unit-app,#all-work) summary:hover,:is(#reading-journal,#unit-app,#all-work) button:hover{color:#80346a}
+    #all-work a{display:inline-block;background:#ffe4ab;border:2px solid #392f48;border-radius:7px;padding:10px 14px;color:#332b41;font-weight:bold} #all-work a:hover,#all-work a:focus-visible{background:#e9dfff}
   </style>
 </head>
 <body>
@@ -153,6 +154,12 @@
           <p class="credit">Fawzy et al. (2026, p. 1)</p>
           <button type="button" data-panel="big">My app design process ↗</button>
         </details>
+      </section>
+      <section id="all-work" aria-labelledby="all-work-title">
+        <p class="eyebrow">07 · COURSE SLIDES</p>
+        <h2 id="all-work-title">See all my work</h2>
+        <p>Follow my TEAC 960 journey from my first AI experiments to the English review games I built for young learners. My slides bring together my weekly projects, skills, design notes and final reflection.</p>
+        <a href="https://docs.google.com/presentation/d/10yCkPd8DpSZDDGTbaisrjbMqrn4SYRF6TfI3O4XDtb8/edit?slide=id.h1ad0384843266b4d_0_1007#slide=id.h1ad0384843266b4d_0_1007" target="_blank" rel="noopener noreferrer">View my full Google Slides presentation ↗</a>
       </section>
       <footer><span>HENGLY TE · TEAC 960 · FALL 2026</span><span>LEARNING IN PUBLIC, ONE EXPERIMENT AT A TIME.</span></footer>
     </main>
