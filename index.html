@@ -10,6 +10,16 @@
   <link rel="stylesheet" href="styles.css">
   <style>
     @media (min-width: 960px) { .room .object.robot { left: 27%; right: auto; top: 32%; bottom: auto; } }
+    #reading-journal{background:#fffaf1;color:#332b41;border:3px solid #392f48;box-shadow:5px 5px #392f48;border-radius:16px;padding:clamp(16px,4vw,36px);margin:30px 0;text-align:left;line-height:1.6}
+    #reading-journal h2{font-size:clamp(23px,3vw,34px);line-height:1.2;margin:8px 0}
+    #reading-journal h3{margin:24px 0 8px}
+    #reading-journal details{border-top:2px solid #ded4d5;padding:6px 0}
+    #reading-journal summary{cursor:pointer;font-weight:bold;padding:10px 0}
+    #reading-journal summary span{display:inline-block;background:#e9dfff;border-radius:5px;padding:2px 8px;margin-right:8px;font:700 14px monospace}
+    #reading-journal p{max-width:72ch;margin:10px 0}
+    #reading-journal .credit{font-size:14px;color:#62536c}
+    #reading-journal button{background:#ffe4ab;border:2px solid #392f48;border-radius:7px;padding:10px 14px;margin:4px 0 12px;color:#332b41;font-weight:bold;cursor:pointer}
+    #reading-journal summary:hover,#reading-journal button:hover{color:#80346a}
   </style>
 </head>
 <body>
@@ -59,6 +69,66 @@
         <button data-panel="big"><span>02</span><b>Something Big</b><small>Projects & applications ↗</small></button>
         <button data-panel="skills"><span>03</span><b>Skills I Shared</b><small>My contribution ↗</small></button>
         <button data-panel="reflection"><span>04</span><b>Reflection</b><small>What changed? ↗</small></button>
+      </section>
+      <section id="reading-journal" aria-labelledby="journal-title">
+        <p class="eyebrow">05 · READING JOURNAL</p>
+        <h2 id="journal-title">How the readings shaped my projects</h2>
+        <p>My notes from Weeks 12–15 trace the decisions behind my quizzes and English learning apps. Open a question to read what I tried and what I want to test next.</p>
+        <details open>
+          <summary><span>Week 12</span> Could I answer my own quiz?</summary>
+          <p>I had ChatGPT turn a class reading into 20 Quizizz questions. I chose the time limit for each item, but setting the timer was the easy part. Suchikova and colleagues’ point about human review gave me a more useful test. Before I use the quiz again, I want to answer every question myself, check the key against the reading and look at which items confused the class.</p>
+          <p class="credit">Suchikova et al. (2026, p. 22)</p>
+          <button type="button" data-panel="new">Quizizz and my other experiments ↗</button>
+        </details>
+        <details>
+          <summary><span>Week 12</span> What did the teacher catch?</summary>
+          <p>For My Clothes Adventure, I asked ChatGPT to check Claude’s work before I tried it. The readings on using more than one model helped me see the value of a second check. Then a teacher reviewing my EK1 app spotted something even more important. Every answer in one game was No. A child could get a perfect score without listening. Now I want to test what each activity actually rewards.</p>
+          <p class="credit">Feng et al. (2026, p. 9) · Xu et al. (2026, p. 7) · Olmanson et al. (2026, pp. 485, 490)</p>
+          <button type="button" data-panel="big">Teacher feedback on EK1 ↗</button>
+        </details>
+        <details>
+          <summary><span>Week 13</span> When should I step in?</summary>
+          <p>While building What I Wear! for nursery learners, Claude asked me to choose a visual direction. That pause reminded me of the readings on breaking AI work into steps and supervising each one. I spent nearly an hour building the app with those decisions along the way. My final check took about ten minutes. In earlier attempts, I had spent about an hour just reviewing the finished app. I’d keep those pauses.</p>
+          <p class="credit">Kazemitabaar et al. (2024, p. 2) · Huang et al. (2025, p. 2)</p>
+          <button type="button" data-panel="skills">My visual design skill ↗</button>
+        </details>
+        <details>
+          <summary><span>Week 14</span> Who decides which activity comes next?</summary>
+          <p>Lucas’s emphasis on teacher judgment helped me explain a choice I made for I Am Hungry! The ten food warm-ups follow Unit 7, but a teacher can open them in any order. If a class needs more listening practice, the teacher can go straight to it. My next check is to try all ten on a classroom screen and verify the answers, audio and picture sizes.</p>
+          <p class="credit">Lucas (2026, p. 7) · Olmanson et al. (2026, p. 493)</p>
+          <button type="button" data-panel="big">My English unit project ↗</button>
+        </details>
+        <details>
+          <summary><span>Week 15</span> What happens when I hide the pictures?</summary>
+          <p>In Playground Quest, the Codex voice made it hard to judge whether a child could recognize a playground word. Reading about variation in AI output made me reconsider my instinct to generate another version. I want to play the same word in both versions on the device children will use, with the pictures hidden first. Then I can tell whether to fix the recording or the picture match.</p>
+          <p class="credit">Chou et al. (2026, p. 1) · Olmanson et al. (2026, p. 492)</p>
+          <button type="button" data-panel="big">Compare the Unit 8 versions ↗</button>
+        </details>
+        <details>
+          <summary><span>Week 15</span> Would I choose to think first?</summary>
+          <p>Study Mode asked me to explain why I wanted children to practice independently. I had to put my teaching goal into words. My notes on learning with AI also mention a trade-off. A pause can help people think, yet they may dislike the extra step. For a young learner, I’d try one quick picture choice before a hint and watch whether children keep playing.</p>
+          <p class="credit">Shen &amp; Tamkin (2026, pp. 1–2) · Buçinca et al. (2021, p. 188)</p>
+          <button type="button" data-panel="new">My Study Mode walkthrough ↗</button>
+        </details>
+        <h3>Across the semester</h3>
+        <details>
+          <summary><span>Skill share</span> How will I know if a prompt improved?</summary>
+          <p>My English Review App Prompts skill starts with the textbook and maps each activity to a learning objective. Reading about teams that test and track prompts made me want to keep a version history. I would run two versions on the same unit and record which one follows the audio rules and covers the objectives more closely.</p>
+          <p class="credit">Thorgeirsson et al. (2026, p. 1) · Mehra et al. (2026, p. 1) · Lyu et al. (2026, p. 5)</p>
+          <button type="button" data-panel="skills">English Review App Prompts ↗</button>
+        </details>
+        <details>
+          <summary><span>Research brief</span> Is a second check worth the time?</summary>
+          <p>In my weekly job-search brief, I asked an agent to rank postings and include original links. Mehra and colleagues helped me specify the limits of the task. Kapoor and colleagues gave me another question to ask. How much time would a second review take, and how many inaccurate deadlines or missing details would it catch?</p>
+          <p class="credit">Mehra et al. (2026, p. 1) · Kapoor et al. (2024, p. 1)</p>
+          <button type="button" data-panel="agents">My weekly search brief ↗</button>
+        </details>
+        <details>
+          <summary><span>Classroom practice</span> What can I check as a teacher?</summary>
+          <p>The reading on experience and code review made me think about my limits as a teacher building software. For I Love My Family! I can try each of the six games on the classroom device, check have and has against the textbook and listen to the letter sounds. Those checks give me evidence about the lesson. They still leave technical questions for someone with more programming experience.</p>
+          <p class="credit">Fawzy et al. (2026, p. 1)</p>
+          <button type="button" data-panel="big">My app design process ↗</button>
+        </details>
       </section>
       <footer><span>HENGLY TE · TEAC 960 · FALL 2026</span><span>LEARNING IN PUBLIC, ONE EXPERIMENT AT A TIME.</span></footer>
     </main>
