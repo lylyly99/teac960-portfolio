@@ -8,70 +8,110 @@ const sections = {
     "Open the laptop to try my English review projects or the TV to read how my thinking changed."
   ],
   "big": [
-    "SOMETHING BIG · WEEKS 12–15",
+    "SOMETHING BIG · ENGLISH UNIT APPS",
     "English practice beyond the classroom",
     "I wanted children in Cambodia to practice the English from their own textbooks at home. A teacher could also use the same activity to warm up a class.",
     [
-      "EK1 · Can a child play by listening?",
-      "WEEK 12 · TEACHER FEEDBACK",
-      "A teacher pointed out that children could recognize a picture before they could choose a written word. She also noticed every answer in one Yes or No game was No. A child could get everything right without listening.",
+      "My Body and My Feelings · EK3 Unit 3",
+      "AUGUST · FIRST ENGLISH APP",
       "Design note",
-      "My next version should let children hear a word and tap a picture. I would mix yes and no answers, check each recording against its picture and keep Mystery Box as a hands-on classroom game.",
+      "A former colleague in Cambodia asked what I had learned at UNL. I suggested turning textbook units into games teachers could use in class and children could revisit at home. For this early teacher-led version, I made eight tap-to-start activities with stars and sound controls and shared a public link. Looking back through 10(D) 8(Re), I reached Deliver. Olmanson et al. (2026, p. 490) give me my next step. I need to watch children try the activities before I decide what to redesign.",
+      "Explore an early English activity|https://claude.ai/public/artifacts/60037266-dfec-4bd2-9982-944f17a44e94"
+    ],
+    [
+      "My Clothes Adventure · Unit 4",
+      "WEEK 12 · CROSS-MODEL REVIEW",
+      "Design note",
+      "I wanted young learners to practice clothing words and sentences from their textbook. I changed the roles of my tools. Claude built the games and ChatGPT checked them before I reviewed them myself. This was my 10(D) 8(Re) Dog Food step, where I tried the prototype. Feng et al. (2026, p. 9) and Xu et al. (2026, p. 7) helped me see why a second model can support my review. A teacher or small group still needs to try it.",
+      "Explore My Clothes Adventure|https://claude.ai/artifact/3L2XJc9AmMk1kPV29nKyzz"
+    ],
+    [
+      "Hello! My Classroom · EK1 Unit 1",
+      "WEEK 12 · TEACHER FEEDBACK",
+      "Design note",
+      "I wanted a short classroom vocabulary warm-up for children just beginning English. This time I shared the prototype with a teacher, moving from Deliver to Discover in 10(D) 8(Re). She pointed out that children could recognize pictures before reading the choices and that every answer in one game was No. Olmanson et al. (2026, pp. 485, 490) helped me see why a working game can miss its objective. My next revision will use picture choices, match audio to images and mix Yes and No answers.",
       "Try the EK1 activity|https://claude.ai/public/artifacts/c4492ba6-d60f-4716-b697-304ad0e4f824",
       "Watch the project video|https://www.youtube.com/watch?v=bLyw0bLIXCE"
     ],
     [
-      "A textbook unit becomes a game",
-      "WEEKS 13–14 · YOUNG LEARNERS",
-      "I used class feedback to revise my visual design instructions and built an English unit app. The challenge was to offer variety while keeping the same target language.",
+      "What I Wear! · Nursery Unit 4",
+      "WEEK 13 · VISUAL DESIGN",
       "Design note",
-      "I start with the unit objective and choose what children should do to show understanding. If I want to check listening, pictures can serve as answers without adding a reading test.",
+      "Class feedback prompted me to rethink how I designed clothing games for nursery children. I used my professor’s taste-to-direction skill and chose the illustrations with Claude during development. I added replayable audio and Teacher Help on each screen. This 10(D) 8(Re) redesign moved my review earlier. Kazemitabaar et al. (2024, p. 2) helped explain why checking in stages gave me more control. My final check took about ten minutes, down from about an hour on earlier builds.",
+      "Explore the nursery prototype|https://claude.ai/artifact/8FE89L8mWrrDKGwyK7r7WQ"
+    ],
+    [
+      "I Am Hungry! · Unit 7",
+      "WEEK 14 · TEACHER-LED WARM-UPS",
+      "Design note",
+      "I wanted teachers to turn the food lessons on pages 55–63 into quick warm-ups. I used my reusable prompt skill to map textbook objectives to ten activities, chose an illustration style and added Bao as a guide. Lucas (2026, p. 7) helped me explain why I let teachers choose the activity order. They know what their class needs that day. I reached Develop in 10(D) 8(Re). My next step is to check the answers, sound and screen fit in all ten games.",
       "Explore the unit app on Claude|https://claude.ai/artifact/49129WRLggXesrqa6NUKqd"
     ],
     [
-      "YL1 Unit 8 · One lesson, two versions",
+      "Playground Quest · Unit 8",
       "WEEK 15 · CODEX AND CLAUDE",
-      "I tried building the same review app with two tools. The voice in the Codex version made me question whether a child could hear the target word clearly. For Claude, I combined my English review prompts with visual design guidance.",
       "Design note",
-      "Try a round with the screen turned away. Can you tell which word to look for? Then check whether the picture matches. These are the checks I want to run before using either version with children.",
+      "I wanted children to review playground language at home or in class. I built versions of the same unit in Codex and Claude. When I heard a serious voice problem in the Codex version, I compared the two builds. I used both visual guidance and my textbook prompt skill in Claude. This was the Discover and Re-derive part of 10(D) 8(Re). Chou et al. (2026, p. 1) helped me interpret the variation. Olmanson et al. (2026, p. 492) informed my next test on learners’ actual devices.",
       "Try the Codex version|https://yl1-unit8-playground-review.pastelmoose41.chatgpt.site",
       "Compare the Claude version|https://claude.ai/artifact/BVwZPjyxaDaFSkAs1jxWn4",
       "Watch my review process|https://www.youtube.com/watch?v=8K2IXeuhYOg"
+    ],
+    [
+      "I Love My Family! · Unit 5",
+      "DESIGN RESEARCH · DATE UNRECORDED",
+      "Design note",
+      "Our course asked what educators without programming experience could build. I chose family vocabulary, grammar and letter sounds as a test. I made six three-to-five-minute games with class stars and teacher controls, then shared a public version. That took me through Deliver in 10(D) 8(Re). Fawzy et al. (2026, p. 1) helped me recognize the limits of my technical review. I still need to test each game on a classroom device and observe how children respond.",
+      "Try the family warm-ups|https://claude.ai/public/artifacts/14aa07b1-aefb-4858-ac3c-2c1a9d696d42"
     ]
   ],
   "new": [
-    "SOMETHING NEW · SMALL EXPERIMENTS",
+    "SOMETHING NEW · SEPTEMBER–DECEMBER",
     "What I tried this semester",
     [
-      "Quizizz and a daily planner",
-      "WEEK 12",
-      "I used ChatGPT to help create a Quizizz link for my class. I also tried building a daily to-do app to organize my own work.",
+      "NotebookLM · A reading in two formats",
+      "SEPTEMBER 2 · STUDY EXPERIMENT",
       "Design note",
-      "For a class quiz, the first test is whether a student can reach the right activity from the shared link. For a planner, I want to see today’s priorities at a glance.",
+      "I wanted another way to revisit a course article. This time I started with a PDF instead of a textbook game. I generated a podcast and a short video, then compared the discussion with my own reading. The debate made the ideas easier to follow, but it left some points out and added others. The article itself was my reference for checking the summaries. I used a simple read, listen and compare process.",
+      "Open my NotebookLM project on intellectual ownership and academic debt|https://notebook.google.com/notebook/0fe42ed2-6461-499b-9313-d5e592bbf1e4"
+    ],
+    [
+      "Qualtrics · Setting up a survey",
+      "OCTOBER 29 · RESEARCH TOOL",
+      "Design note",
+      "I wanted to save time entering survey questions. I used Claude Cowork in the browser to transfer them into Qualtrics. This was my first pass at delegating data entry. My log records the setup, with no completed revision cycle. Looking back, Suchikova et al. (2026, p. 22) give me a check for the next pass. I would compare each item and response option with the original questionnaire before using it."
+    ],
+    [
+      "Quizizz · A class reading quiz",
+      "WEEK 12 · TEACHING ASSISTANT PROJECT",
+      "Design note",
+      "I wanted my class to practice ideas from an assigned reading. I gave ChatGPT the reading website, had it draft 20 questions, set the timing myself and shared the quiz link. In 10(D) 8(Re) terms, I moved from Define to Develop and Deliver. Suchikova et al. (2026, p. 22) helped me identify what I still need to check. I plan to answer every item, verify the key against the reading and use class responses to revise confusing questions."
+    ],
+    [
+      "Daily planner",
+      "WEEK 12 · PERSONAL TOOL",
+      "Design note",
+      "Seeing classmates build planners made me want one for organizing my own week. I tried a two-step process. ChatGPT drafted the prompt and Claude built the prototype. Unlike the quiz, this experiment came from a practical need and peer examples. I used my own schedule as the design brief, with no formal educational framework or reading recorded.",
       "Explore my Week 12 prototype|https://claude.ai/artifact/F9tTg1BymViduEFcv7T7fG"
     ],
     [
       "Money Tracker",
-      "WEEK 14",
-      "I tried building a tool for tracking my everyday spending. It gave me a simple way to judge an AI-generated app using a task I already knew how to do.",
+      "WEEK 14 · PERSONAL TOOL",
       "Design note",
-      "My test is to enter a few sample expenses and compare the total with my own calculation. Use sample amounts if you try it.",
+      "I wanted to keep track of everyday spending. I used an AI-assisted prototype to explore a simpler task than my classroom games. My next check is to enter sample expenses and compare the total with my own calculation. This was a personal experiment. My notes record no formal framework or educational reading for it.",
       "Try Money Tracker|https://my-spending-tracker.pastelmoose41.chatgpt.site"
     ],
     [
-      "Learning with questions",
-      "WEEK 15 · CHATGPT STUDY MODE",
-      "I used Study Mode to think through how to prompt an English review app. I had to explain why students might use it independently and why I wanted different kinds of practice.",
+      "ChatGPT Study Mode",
+      "WEEK 15 · LEARNING EXPERIMENT",
       "Design note",
-      "Asking me to explain my choice made my assumptions visible. I want to give learners that same chance to think before showing feedback.",
+      "I wanted to learn how to write a better prompt for a textbook app. Instead of starting with a generated prompt, I answered questions, explained my choices and used feedback to reconsider what independent practice should look like. Shen and Tamkin (2026, pp. 1–2) and Buçinca et al. (2021, p. 188) helped me reflect on the trade-off. Asking learners to think first can support learning, but too many interruptions may discourage them.",
       "Watch the walkthrough|https://www.youtube.com/watch?v=HN_6x6ogtmE"
     ],
     [
-      "This portfolio",
+      "This interactive portfolio",
       "WEEK 15 · GITHUB PAGES",
-      "I learned to publish a page and troubleshoot a missing character image. The picture was in the repository, but the page was looking in a different folder.",
       "Design note",
-      "The objects in this room give each project a home. The four shortcuts offer a quicker route for visitors who already know what they want to read."
+      "I wanted classmates to explore my semester through a study room. I built a clickable page, published it and tried opening the projects myself. A missing character led me to correct the image path. When the TV covered the robot, I moved the robot and retested both buttons. I used a build, publish and test cycle. Looking back, these fixes illustrate Olmanson et al.’s (2026, p. 492) point about testing where visitors actually use a prototype."
     ]
   ],
   "skills": [
@@ -80,17 +120,15 @@ const sections = {
     [
       "English Review App Prompts",
       "FOR ENGLISH TEACHERS",
-      "I put together reusable instructions for building review games from a student book and teacher guide. The teacher supplies the unit, the learner level and the target language.",
       "Design note",
-      "Keep the same objective while varying what the child does. For example, children might first pick the picture they hear and then decide if a spoken word matches a picture. Check that both tasks require listening.",
+      "I kept repeating the same textbook instructions for each app, so I saved them as a skill for English teachers. I mapped activities to objectives, added audio rules and shared the skill with my class. In 10(D) 8(Re), this was Deposit and Re-disseminate. Lyu et al. (2026, p. 5) inspired my next improvement. I want to track versions and compare their results on the same unit.",
       "Read my skill share on Canvas (course login)|https://mynu.instructure.com/courses/41943/discussion_topics/771313?entryId=683083"
     ],
     [
       "Making visual choices explicit",
       "WEEK 13 · CLAUDE",
-      "I used my professor’s taste-to-direction skill and class feedback to develop visual instructions for a young learner app.",
       "Design note",
-      "Instead of asking for a cute interface, I can ask for one clear picture per choice, enough space to tap it and a visible replay button. A teacher can check those decisions directly.",
+      "Class feedback led me to adapt my professor’s taste-to-direction skill for young learners. I tried making decisions about pictures and controls while Claude was building the app. Huang et al. (2025, p. 2) helped me understand this shift toward planning and supervising. I now ask for a clear picture per choice and an easy-to-find replay button.",
       "Watch the visual design demonstration|https://drive.google.com/file/d/1okyZA7M9vgc5pmM6rzZhxe8aXPLskba-/view"
     ]
   ],
@@ -100,9 +138,19 @@ const sections = {
     [
       "August",
       "STARTING POINT",
-      "I used AI for grammar checks, article summaries and educational apps. I also tried turning a reading into a podcast and video with NotebookLM.",
-      "Open my NotebookLM project on intellectual ownership and academic debt|https://notebook.google.com/notebook/0fe42ed2-6461-499b-9313-d5e592bbf1e4",
+      "I used AI for grammar checks, article summaries and educational apps. I shared an early English app for young learners.",
       "Explore an early English activity|https://claude.ai/public/artifacts/60037266-dfec-4bd2-9982-944f17a44e94"
+    ],
+    [
+      "September 2",
+      "NOTEBOOKLM",
+      "I made a podcast and video from a reading and compared them with the article.",
+      "Open my NotebookLM project on intellectual ownership and academic debt|https://notebook.google.com/notebook/0fe42ed2-6461-499b-9313-d5e592bbf1e4"
+    ],
+    [
+      "October 29",
+      "QUALTRICS",
+      "I used Claude Cowork to enter survey questions in Qualtrics."
     ],
     [
       "Weeks 11–12",
@@ -201,6 +249,7 @@ for (const [key, [kicker, title, ...items]] of Object.entries(sections)) {
   }).join('');
   panels[key] = {kicker, title, body};
 }
+panels.timeline = {kicker:"PROJECT DESIGN NOTES · FALL 2026", title:"How my process changed", body:"<p>I started with a teacher-led game, then tried new ways to check my work. These projects follow my course log. I grouped work from the same week together. Where I mention 10(D) 8(Re), I’m using the design framework from Olmanson et al. (2026).</p>" + [sections.big[3],sections.new[2],sections.new[3],sections.new[4],sections.new[5],sections.big[4],sections.big[5],sections.big[6],sections.new[6],sections.big[7],sections.new[7],sections.big[8],sections.new[8],sections.big[9]].map(([heading,tag,...lines]) => '<div class="project-card"><b>' + heading + '</b><small>' + tag + '</small>' + lines.map(paragraph).join("") + '</div>').join("")};
 const modal=document.getElementById('modal');
 const closeButton=document.getElementById('close-modal');
 const title=document.getElementById('modal-title');
