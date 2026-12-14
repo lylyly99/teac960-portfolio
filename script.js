@@ -101,6 +101,7 @@ const sections = {
       "August",
       "STARTING POINT",
       "I used AI for grammar checks, article summaries and educational apps. I also tried turning a reading into a podcast and video with NotebookLM.",
+      "Open my NotebookLM project on intellectual ownership and academic debt|https://notebook.google.com/notebook/0fe42ed2-6461-499b-9313-d5e592bbf1e4",
       "Explore an early English activity|https://claude.ai/public/artifacts/60037266-dfec-4bd2-9982-944f17a44e94"
     ],
     [
