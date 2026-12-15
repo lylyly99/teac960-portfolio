@@ -30,15 +30,15 @@ const sections = {
       "WEEK 12 · TEACHER FEEDBACK",
       "Design note",
       "I wanted a short classroom vocabulary warm-up for children just beginning English. This time I shared the prototype with a teacher, moving from Deliver to Discover in 10(D) 8(Re). She pointed out that children could recognize pictures before reading the choices and that every answer in one game was No. Olmanson et al. (2026, pp. 485, 490) helped me see why a working game can miss its objective. My next revision will use picture choices, match audio to images and mix Yes and No answers.",
-      "Try the EK1 activity|https://claude.ai/public/artifacts/c4492ba6-d60f-4716-b697-304ad0e4f824",
-      "Watch the project video|https://www.youtube.com/watch?v=bLyw0bLIXCE"
+      "Try the EK1 activity|https://claude.ai/public/artifacts/c4492ba6-d60f-4716-b697-304ad0e4f824"
     ],
     [
       "What I Wear! · Nursery Unit 4",
       "WEEK 13 · VISUAL DESIGN",
       "Design note",
       "Class feedback prompted me to rethink how I designed clothing games for nursery children. I used my professor’s taste-to-direction skill and chose the illustrations with Claude during development. I added replayable audio and Teacher Help on each screen. This 10(D) 8(Re) redesign moved my review earlier. Kazemitabaar et al. (2024, p. 2) helped explain why checking in stages gave me more control. My final check took about ten minutes, down from about an hour on earlier builds.",
-      "Explore the nursery prototype|https://claude.ai/artifact/8FE89L8mWrrDKGwyK7r7WQ"
+      "Explore the nursery prototype|https://claude.ai/artifact/8FE89L8mWrrDKGwyK7r7WQ",
+      "Watch my Week 13 project video|https://www.youtube.com/watch?v=bLyw0bLIXCE"
     ],
     [
       "I Am Hungry! · Unit 7",
@@ -241,6 +241,8 @@ function paragraph(line) {
   if (line.startsWith('<h3>')) return line;
   return '<p>' + line + '</p>';
 }
+// The Week 13 nursery project appears in both categories and once in the timeline.
+sections.new.splice(6, 0, sections.big[6]);
 for (const [key, [kicker, title, ...items]] of Object.entries(sections)) {
   const body = items.map(item => {
     if (typeof item === 'string') return paragraph(item);
@@ -249,7 +251,7 @@ for (const [key, [kicker, title, ...items]] of Object.entries(sections)) {
   }).join('');
   panels[key] = {kicker, title, body};
 }
-panels.timeline = {kicker:"PROJECT DESIGN NOTES · FALL 2026", title:"How my process changed", body:"<p>I started with a teacher-led game, then tried new ways to check my work. These projects follow my course log. I grouped work from the same week together. Where I mention 10(D) 8(Re), I’m using the design framework from Olmanson et al. (2026).</p>" + [sections.big[3],sections.new[2],sections.new[3],sections.new[4],sections.new[5],sections.big[4],sections.big[5],sections.big[6],sections.new[6],sections.big[7],sections.new[7],sections.big[8],sections.new[8],sections.big[9]].map(([heading,tag,...lines]) => '<div class="project-card"><b>' + heading + '</b><small>' + tag + '</small>' + lines.map(paragraph).join("") + '</div>').join("")};
+panels.timeline = {kicker:"PROJECT DESIGN NOTES · FALL 2026", title:"How my process changed", body:"<p>I started with a teacher-led game, then tried new ways to check my work. These projects follow my course log. I grouped work from the same week together. Where I mention 10(D) 8(Re), I’m using the design framework from Olmanson et al. (2026).</p>" + [sections.big[3],sections.new[2],sections.new[3],sections.new[4],sections.new[5],sections.big[4],sections.big[5],sections.big[6],sections.new[7],sections.big[7],sections.new[8],sections.big[8],sections.new[9],sections.big[9]].map(([heading,tag,...lines]) => '<div class="project-card"><b>' + heading + '</b><small>' + tag + '</small>' + lines.map(paragraph).join("") + '</div>').join("")};
 const modal=document.getElementById('modal');
 const closeButton=document.getElementById('close-modal');
 const title=document.getElementById('modal-title');
